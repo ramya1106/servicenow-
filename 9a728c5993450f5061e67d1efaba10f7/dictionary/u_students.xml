@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="aa73001d93450f5061e67d1efaba1051" label="Students" max_length="40" name="u_students" type="collection">
+        <element label="Department" max_length="40" name="u_department" type="string"/>
+        <element label="Mobile Number" max_length="40" name="u_mobile_number" type="phone_number_e164"/>
+        <element label="Roll Number" max_length="40" name="u_roll_number" type="string"/>
+        <element label="Name" max_length="40" name="u_name" type="string"/>
+    </element>
+</database>
